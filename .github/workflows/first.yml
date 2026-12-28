@@ -1,0 +1,19 @@
+name: first-workflow
+on: push
+jobs:
+    first-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: checkout-on-ubuntu
+              uses: actions/checkout@v4
+              with:
+                node-version: 24
+                cache: npm
+
+            - name: install dependency
+              run: npm ci # This cmd download all project dependency
+
+            - name: make react build
+              run: npm run build # This cmd compiles and bundles React code into production-ready files
+
+              
