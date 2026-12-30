@@ -11,6 +11,7 @@ function App() {
     <>
       <h1>React Github Action</h1>
       <h2>Create 2nd Branch</h2>
+      <h3>PR & Marge Practice</h3>
     </>
   )
 }
