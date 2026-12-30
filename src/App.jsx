@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h1>React Github Action</h1>
+      <h2>Create 2nd Branch</h2>
     </>
   )
 }
